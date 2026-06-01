@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bayline Enquiries</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="admin-page">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Bayline Property Group home">
+        <img src="assets/bayline-logo-wide.png" alt="Bayline Property Group logo" />
+      </a>
+      <nav class="site-nav admin-nav" aria-label="Admin navigation">
+        <a href="index.html">Website</a>
+        <a href="/api/enquiries.csv">Download CSV</a>
+      </nav>
+    </header>
+
+    <main class="admin-main">
+      <section class="admin-shell">
+        <div class="section-heading">
+          <p class="eyebrow">Enquiry inbox</p>
+          <h1>Bayline leads</h1>
+          <p>New website enquiries submitted through the contact form appear here.</p>
+        </div>
+        <div class="admin-status" role="status" aria-live="polite">Loading enquiries...</div>
+        <div class="leads-table-wrap">
+          <table class="leads-table">
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Name</th>
+                <th>Contact</th>
+                <th>Interest</th>
+                <th>Message</th>
+              </tr>
+            </thead>
+            <tbody id="leads-body"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <script src="admin.js"></script>
+  </body>
+</html>
